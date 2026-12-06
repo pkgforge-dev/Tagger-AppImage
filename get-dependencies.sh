@@ -4,9 +4,10 @@ set -eu
 
 ARCH=$(uname -m)
 
-echo "Installing package and its dependencies..."
+echo "Building package and its dependencies..."
 echo "---------------------------------------------------------------"
-make-aur-package tagger
+# Builds the PKGBUILD kept in this repo, not the AUR one (see the note in it)
+make-aur-package
 
 echo "Installing debloated packages..."
 echo "---------------------------------------------------------------"
